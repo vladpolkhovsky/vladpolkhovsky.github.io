@@ -1,0 +1,408 @@
+{
+  "intro": {
+    "title": "Наш год",
+    "description": "Двенадцать месяцев вместе",
+    "button": "Начать путешествие",
+    "photos": [
+      "photos/17.webp",
+      "photos/38.webp",
+      "photos/41.webp",
+      "photos/47.webp"
+    ]
+  },
+  "final": {
+    "title": "Дальше — мы",
+    "description": "Спасибо за этот год. За каждый день, который хочется прожить ещё раз.",
+    "button": "Начать заново",
+    "photos": [
+      "photos/40.webp",
+      "photos/19.webp"
+    ]
+  },
+  "months": [
+    {
+      "month": "Январь",
+      "title": "День рождения Дашули",
+      "description": "В январе родилась Дашуля.",
+      "parts": [
+        {},
+        {
+          "title": "Кот-торт",
+          "description": "Надеюсь, у нас появится свой собственный кошь!",
+          "decoration": "kitten"
+        }
+      ],
+      "decoration": "cake",
+      "photos": [
+        "photos/55.webp",
+        "photos/54.webp",
+        "photos/52.webp",
+        "photos/53.webp"
+      ],
+      "theme": "winter",
+      "background": {
+        "color": "#661e37",
+        "glow": "#ffc38a"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    },
+    {
+      "month": "Февраль",
+      "title": "Ледяной заезд",
+      "description": "Именно в этом феврале Даша чуть не убилась, прыгнув с горки на ледянке.",
+      "parts": [
+        {
+          "decoration": "ski"
+        },
+        {
+          "title": "Месяц праздников",
+          "description": "14 февраля я отметил со своей Дашулей. А ещё мы побывали на дне рождения у Риты!",
+          "decoration": "valentine"
+        }
+      ],
+      "photos": [
+        "photos/48.webp",
+        "photos/49.webp",
+        "photos/50.webp",
+        "photos/51.webp"
+      ],
+      "theme": "winter",
+      "background": {
+        "color": "#453749",
+        "glow": "#ffc6b3"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    },
+    {
+      "month": "Март",
+      "title": "Париж для двоих",
+      "description": "После долгого перерыва я снова в Европе. И впервые в Париже! Надеюсь, в следующем году мы с Дашей сюда вернёмся.",
+      "parts": [
+        {
+          "decoration": "paris"
+        },
+        {
+          "title": "Зоопарк",
+          "description": "С Дашулей мы сходили в Минский зоопарк. А я ещё и в боулинг. Там свой зоопарк — кегли живут стаями по десять и ужасно боятся шаров.",
+          "decoration": "zoo"
+        }
+      ],
+      "photos": [
+        "photos/27.webp",
+        "photos/28.webp",
+        "photos/29.webp",
+        "photos/25.webp",
+        "photos/26.webp",
+        "photos/24.webp"
+      ],
+      "theme": "spring",
+      "background": {
+        "color": "#563445",
+        "glow": "#ff96ba"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    },
+    {
+      "month": "Апрель",
+      "title": "Маленькая остановка",
+      "description": "Иногда целый день вспоминается по одной случайной фотографии.",
+      "photos": [
+        "photos/5.webp"
+      ],
+      "theme": "spring",
+      "background": {
+        "color": "#514034",
+        "glow": "#ffcfa9"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      },
+      "decoration": "stop"
+    },
+    {
+      "month": "Май",
+      "title": "Вроцлав",
+      "description": "Странное дело. Поездка во Вроцлав была классной, а понравилась нам не очень. Даша расскажет, если захочет. Впереди — Чехия!",
+      "parts": [
+        {
+          "decoration": "wroclaw"
+        },
+        {
+          "title": "Здание и камни",
+          "description": "В Чехии мы много чего посмотрели, а ещё нашли очень крутой камень. Кажется, это антимонит!",
+          "decoration": "prague"
+        },
+        {
+          "title": "Дорога домой и прибытие в Гродно",
+          "description": "Домой доехали легко, без напряга. Такая дорога нам понравилась! А потом мы с друзьями отправились в Гродно.",
+          "decoration": "grodno"
+        },
+        {
+          "title": "Просто мои друзья",
+          "description": "Мои кенты лучше всех!",
+          "decoration": "friends"
+        }
+      ],
+      "photos": [
+        "photos/17.webp",
+        "photos/18.webp",
+        "photos/19.webp",
+        "photos/20.webp",
+        "photos/21.webp",
+        "photos/22.webp",
+        "photos/23.webp",
+        "photos/14.webp",
+        "photos/15.webp",
+        "photos/16.webp"
+      ],
+      "theme": "spring",
+      "background": {
+        "color": "#41452e",
+        "glow": "#ffe4ad"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    },
+    {
+      "month": "Июнь",
+      "title": "Впервые в Лошицком парке и госпитализация",
+      "description": "Июнь был не особо богат на события. Мы гуляли, было жарко. А Дашуля впервые отправилась в больничку.",
+      "parts": [
+        {
+          "decoration": "park"
+        },
+        {
+          "title": "Июньская жара",
+          "description": "От июньской жары мы с Дашулей спасались в бассейне под открытым небом.",
+          "decoration": "pool"
+        }
+      ],
+      "photos": [
+        "photos/11.webp",
+        "photos/10.webp",
+        "photos/12.webp",
+        "photos/13.webp"
+      ],
+      "theme": "summer",
+      "background": {
+        "color": "#5c3a27",
+        "glow": "#ffce7b"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    },
+    {
+      "month": "Июль",
+      "title": "Смена парадигмы",
+      "description": "В июле я уволился с предыдущей работы и устроился в Яндекс. Теперь я яндексоид!",
+      "photos": [
+        "photos/8.webp",
+        "photos/9.webp"
+      ],
+      "theme": "summer",
+      "background": {
+        "color": "#694324",
+        "glow": "#ffbd65"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      },
+      "decoration": "yandex"
+    },
+    {
+      "month": "Август",
+      "title": "Юбилей батька",
+      "description": "В августе я ездил в Пинск отмечать юбилей своего папули.",
+      "parts": [
+        {
+          "decoration": "pinsk"
+        },
+        {
+          "title": "Командировка в Сосисю",
+          "description": "Поесть за бюджетные деньги.",
+          "decoration": "trip"
+        }
+      ],
+      "photos": [
+        "photos/2.webp",
+        "photos/3.webp",
+        "photos/4.webp",
+        "photos/0.webp",
+        "photos/1.webp"
+      ],
+      "theme": "summer",
+      "background": {
+        "color": "#623623",
+        "glow": "#ffb156"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    },
+    {
+      "month": "Сентябрь",
+      "title": "Рига — Рим — Лиссабон — домой",
+      "description": "Вот это был сентябрь! Сначала мы поехали на музыкальный фестиваль в Ригу, потом в Рим, а оттуда в Лиссабон. Нам понравилось всё до последней остановки!",
+      "parts": [
+        {"decoration":"colosseum"},
+        {"title":"Рим","description":"Раз в году в римском Пантеоне идёт дождь из роз. На Пятидесятницу через отверстие в куполе в зал сыплются тысячи лепестков.","decoration":"pantheon"},
+        {"title":"Португалия","description":"В Лиссабоне до сих пор работает книжный магазин Bertrand, основанный в 1732 году. А ещё Португалия производит больше пробки, чем любая другая страна.","decoration":"lisbon"},
+        {"title":"Мыс Рока","description":"Я впервые побывал на мысе Рока — самой западной точке материковой Европы. Под ногами — скалы, а впереди — Атлантика.","decoration":"roca"}
+      ],
+      "photos": [
+        "photos/38.webp",
+        "photos/37.webp",
+        "photos/45.webp",
+        "photos/41.webp",
+        "photos/39.webp",
+        "photos/40.webp",
+        "photos/42.webp",
+        "photos/43.webp",
+        "photos/44.webp",
+        "photos/46.webp",
+        "photos/47.webp"
+      ],
+      "theme": "autumn",
+      "background": {
+        "color": "#602f21",
+        "glow": "#ffad5c"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    },
+    {
+      "month": "Октябрь",
+      "title": "День рождения",
+      "description": "В Барановичах мы устроили совместный день рождения. Как же я был рад отметить свой день в компании друзей!",
+      "decoration": "baranovichi",
+      "photos": [
+        "photos/34.webp",
+        "photos/35.webp",
+        "photos/36.webp"
+      ],
+      "theme": "autumn",
+      "background": {
+        "color": "#54291c",
+        "glow": "#ff9755"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    },
+    {
+      "month": "Ноябрь",
+      "title": "С Дашулей в Армению",
+      "description": "В ноябре мы снова в пути! Я заглянул в местный офис Яндекса, а потом мы с Дашулей здорово погуляли по городу.",
+      "parts": [
+        {"decoration":"ararat"},
+        {
+          "decoration":"yerevan",
+          "sign":"electroforez.png",
+          "title": "Электрофорез",
+          "description": "После долгого перерыва «Электрофорез» снова на сцене. А мы с Дашулей — в зале!"
+        }
+      ],
+      "photos": [
+        "photos/33.webp",
+        "photos/31.webp",
+        "photos/32.webp",
+        "photos/30.webp"
+      ],
+      "theme": "autumn",
+      "background": {
+        "color": "#442634",
+        "glow": "#ffbc97"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    },
+    {
+      "month": "Декабрь",
+      "title": "Паспорт и ёлка",
+      "description": "В этом году мы впервые купили живую ёлку. Надеюсь, это не последняя наша ёлка!",
+      "decoration":"fir",
+      "photos": [
+        "photos/7.webp",
+        "photos/6.webp"
+      ],
+      "theme": "winter",
+      "background": {
+        "color": "#29374a",
+        "glow": "#ffd297"
+      },
+      "lighting": {
+        "intensity": 1,
+        "warmth": 0.06
+      },
+      "particles": {
+        "count": 95,
+        "speed": 1
+      }
+    }
+  ]
+}
